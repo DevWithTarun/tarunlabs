@@ -8,7 +8,7 @@
     <meta name="description"
         content="Official hub for Tarun Labs Privacy Policy, Terms of Service, Data Deletion instructions, and Trader Contact information for Google Play apps, games, AI tools, and software." />
 
-    <link rel="icon" type="image/png" href="tarun-labs-multicolor-app-icon-512.png" />
+    <link rel="icon" type="image/png" href="tarun-labs-multicolor-symbol-1024-transparent.png" />
     <link rel="apple-touch-icon" href="tarun-labs-multicolor-app-icon-512.png" />
     <meta property="og:title" content="Tarun Labs — Legal Policies &amp; Developer Info" />
     <meta property="og:description"
@@ -28,16 +28,16 @@
     <header>
         <div class="container">
             <div class="topbar">
-                <a class="brand" href="index.html">
+                <a class="brand" href="./">
                     <img src="tarun-labs-multicolor-app-icon-512.png" alt="Tarun Labs app icon" class="brand-icon" />
                     <span class="brand-text"><strong>Tarun</strong> <span>Labs</span></span>
                 </a>
                 <nav aria-label="Primary navigation">
-                    <a href="index.html" class="active" aria-current="page">Home</a>
-                    <a href="privacy-policy.html">Privacy Policy</a>
-                    <a href="terms.html">Terms of Service</a>
-                    <a href="data-deletion.html">Data Deletion</a>
-                    <a href="trader-contact.html">Trader &amp; Contact</a>
+                    <a href="./" class="active" aria-current="page">Home</a>
+                    <a href="privacy-policy/">Privacy Policy</a>
+                    <a href="terms/">Terms of Service</a>
+                    <a href="data-deletion/">Data Deletion</a>
+                    <a href="trader-contact/">Trader &amp; Contact</a>
                 </nav>
             </div>
 
@@ -66,7 +66,7 @@
         </section>
 
         <div class="link-grid">
-            <a href="privacy-policy.html" class="link-card accent-blue">
+            <a href="privacy-policy/" class="link-card accent-blue">
                 <div>
                     <p class="link-card-title">Privacy Policy</p>
                     <p class="link-card-desc">
@@ -77,7 +77,7 @@
                 <span class="link-card-arrow">Open Privacy Policy &rarr;</span>
             </a>
 
-            <a href="terms.html" class="link-card accent-red">
+            <a href="terms/" class="link-card accent-red">
                 <div>
                     <p class="link-card-title">Terms of Service</p>
                     <p class="link-card-desc">
@@ -88,7 +88,7 @@
                 <span class="link-card-arrow">Open Terms of Service &rarr;</span>
             </a>
 
-            <a href="data-deletion.html" class="link-card accent-green">
+            <a href="data-deletion/" class="link-card accent-green">
                 <div>
                     <p class="link-card-title">Data Deletion Requests</p>
                     <p class="link-card-desc">
@@ -99,7 +99,7 @@
                 <span class="link-card-arrow">Open Data Deletion &rarr;</span>
             </a>
 
-            <a href="trader-contact.html" class="link-card accent-amber">
+            <a href="trader-contact/" class="link-card accent-amber">
                 <div>
                     <p class="link-card-title">Trader &amp; Contact Info</p>
                     <p class="link-card-desc">
@@ -114,8 +114,9 @@
 
     <footer>
         <img src="tarun-labs-multicolor-symbol-1024-transparent.png" alt="" class="footer-symbol" aria-hidden="true" />
-        <span>&copy; 2026 Tarun Labs &middot; Operated by Tarun Chhabra &middot; All rights reserved.</span>
+        <span>&copy; <span id="year">2026</span> Tarun Labs &middot; Operated by Tarun Chhabra &middot; All rights reserved.</span>
     </footer>
+  <script>var y = document.getElementById('year'); if (y) y.textContent = new Date().getFullYear();</script>
 </body>
 
 </html>
